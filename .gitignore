@@ -1,4 +1,7 @@
 venv/
 db.sqlite3
+staticfiles/
+gunicorn.pid
+gunicorn-*.log
 __pycache__/
 *.pyc
